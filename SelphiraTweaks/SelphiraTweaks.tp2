@@ -92,7 +92,7 @@ COPY ~SelphiraTweaks/2da/mxsplran.2da~ ~override~
 BEGIN @24
 GROUP @200
 DESIGNATED 24
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
+REQUIRE_PREDICATE GAME_IS ~bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxspldru.2da~ @401
 
 COPY ~SelphiraTweaks/2da/mxspldru.2da~ ~override~
