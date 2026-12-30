@@ -10,7 +10,7 @@
 @26 = ~Progression des sorts des pretres~
 @27 = ~Progression des sorts des chamans~
 @30 = ~Erudition des classes~
-@40 = ~Lancement des sorts depuis les parchemins au niveau (de mage) du personnage~
+@40 = ~Lancement des sorts depuis les parchemins au niveau d'apprentissage du sort +1 (minimum 6)~
 @50 = ~Adaptation des bonus d'experience du désarmement des pièges, du pickpocket et de l'apprentissage des sorts~
 
 // Groupes de composants

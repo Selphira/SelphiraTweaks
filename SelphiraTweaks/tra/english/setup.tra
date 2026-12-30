@@ -1,0 +1,22 @@
+// Component titles
+@10 = ~Charisma effect on prices~
+@11 = ~Reputation effect on prices~
+@20 = ~Mage spell progression~
+@21 = ~Sorcerer spell progression~
+@22 = ~Paladin spell progression~
+@23 = ~Ranger spell progression~
+@24 = ~Druid spell progression~
+@25 = ~Bard spell progression~
+@26 = ~Cleric spell progression~
+@27 = ~Shaman spell progression~
+@30 = ~Class lore~
+@40 = ~Cast spells from scrolls at the level the spell is learned +1 (minimum 6)~
+@50 = ~Adjusted experience rewards for disarming traps, picking locks and learning spells~
+
+// Component groups
+@200 = ~Spell progression~
+
+// Error messages
+@400 = ~This component is not available for your game~
+@401 = ~Required file missing~
+@402 = ~This component requires TobEx to be installed first.~

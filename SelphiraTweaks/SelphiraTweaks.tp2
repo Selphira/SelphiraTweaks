@@ -8,6 +8,9 @@ AUTO_TRA ~SelphiraTweaks/tra/%s~
 LANGUAGE ~Francais~ ~french~
          ~SelphiraTweaks/tra/french/setup.tra~
 
+LANGUAGE ~English~ ~english~
+         ~SelphiraTweaks/tra/english/setup.tra~
+
 ////////
 // Effet du charisme sur les prix
 ////////
@@ -143,7 +146,7 @@ REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~lore.2da~ @401
 COPY ~SelphiraTweaks/2da/lore.2da~ ~override~
 
 ////////
-// Lancement des sorts depuis les parchemins au niveau (de mage) du personnage
+// Lancement des sorts depuis les parchemins au niveau d'apprentissage du sort +1 (minimum 6)
 // Conflit avec cdtweaks(2170)
 ////////
 BEGIN @40 DESIGNATED 40
