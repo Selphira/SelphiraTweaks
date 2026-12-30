@@ -169,9 +169,11 @@ COPY_EXISTING_REGEXP GLOB ~^.+\.itm$~ ~override~
 								READ_SHORT 0x1c spell_type
 								READ_LONG 0x34 spell_level
 								PATCH_IF spell_type == 1 BEGIN // wizard
+									SET spell_level = spell_level > 9 ? 9 : spell_level
 									SET level = $wizard_levels(~%spell_level%~)
 								END
 								ELSE PATCH_IF spell_type == 2 BEGIN // priest
+									SET spell_level = spell_level > 7 ? 7 : spell_level
 									SET level = $priest_levels(~%spell_level%~)
 								END
 							END
