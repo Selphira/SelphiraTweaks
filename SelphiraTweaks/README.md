@@ -12,7 +12,7 @@ Petit mod sans prétention qui va modifier certains aspects du jeu.
 
 ### Effet du charisme sur les prix (10)
 Un très faible charisme va influence le prix des marchandises à la hausse, et un charisme au dessus de 20 continuera de faire baisser les prix.  
-La fourchette de prix varie désormais de +12% à -35%
+La fourchette de prix varie désormais de +12% à -30%
 
 ### Effet de la réputation sur les prix (11)
 Pourquoi les marchands prendraient le risque de se faire égorger ou piller en vendant des objet à 1000% de leur prix à des ordures reconnues ?   
