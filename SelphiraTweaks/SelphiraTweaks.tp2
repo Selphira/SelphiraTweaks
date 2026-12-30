@@ -13,7 +13,7 @@ LANGUAGE ~Francais~ ~french~
 ////////
 BEGIN @10
 DESIGNATED 10
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~CHRMODST.2DA~ @401
 
 COPY ~SelphiraTweaks/2da/CHRMODST.2DA~ ~override~
@@ -23,7 +23,7 @@ COPY ~SelphiraTweaks/2da/CHRMODST.2DA~ ~override~
 ////////
 BEGIN @11
 DESIGNATED 11
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~REPMODST.2DA~ @401
 
 COPY ~SelphiraTweaks/2da/REPMODST.2DA~ ~override~
@@ -34,7 +34,7 @@ COPY ~SelphiraTweaks/2da/REPMODST.2DA~ ~override~
 BEGIN @20
 GROUP @200
 DESIGNATED 20
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxsplwiz.2da~ @401
 
 COPY ~SelphiraTweaks/2da/mxsplwiz.2da~ ~override~
@@ -45,7 +45,7 @@ COPY ~SelphiraTweaks/2da/mxsplwiz.2da~ ~override~
 BEGIN @21
 GROUP @200
 DESIGNATED 21
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxsplsrc.2da~ @401
 
 COPY ~SelphiraTweaks/2da/mxsplsrc.2da~ ~override~
@@ -70,7 +70,7 @@ END
 BEGIN @22
 GROUP @200
 DESIGNATED 22
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxsplpal.2da~ @401
 
 COPY ~SelphiraTweaks/2da/mxsplpal.2da~ ~override~
@@ -81,7 +81,7 @@ COPY ~SelphiraTweaks/2da/mxsplpal.2da~ ~override~
 BEGIN @23
 GROUP @200
 DESIGNATED 23
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxsplran.2da~ @401
 
 COPY ~SelphiraTweaks/2da/mxsplran.2da~ ~override~
@@ -92,7 +92,7 @@ COPY ~SelphiraTweaks/2da/mxsplran.2da~ ~override~
 BEGIN @24
 GROUP @200
 DESIGNATED 24
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxspldru.2da~ @401
 
 COPY ~SelphiraTweaks/2da/mxspldru.2da~ ~override~
@@ -103,7 +103,7 @@ COPY ~SelphiraTweaks/2da/mxspldru.2da~ ~override~
 BEGIN @25
 GROUP @200
 DESIGNATED 25
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxsplbrd.2da~ @401
 
 COPY ~SelphiraTweaks/2da/mxsplbrd.2da~ ~override~
@@ -114,7 +114,7 @@ COPY ~SelphiraTweaks/2da/mxsplbrd.2da~ ~override~
 BEGIN @26
 GROUP @200
 DESIGNATED 26
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxsplprs.2da~ @401
 
 COPY ~SelphiraTweaks/2da/mxsplprs.2da~ ~override~
@@ -124,7 +124,7 @@ COPY ~SelphiraTweaks/2da/mxsplprs.2da~ ~override~
 ////////
 BEGIN @30
 DESIGNATED 30
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet  iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~lore.2da~ @401
 
 COPY ~SelphiraTweaks/2da/lore.2da~ ~override~
@@ -176,7 +176,7 @@ COPY_EXISTING_REGEXP GLOB ~^.+\.itm$~ ~override~
 ////////
 BEGIN @50
 DESIGNATED 50
-REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet~ @400
+REQUIRE_PREDICATE GAME_IS ~soa tob bgt bg2ee eet  iwdee~ @400
 REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~xpbonus.2da~ @401
 
 COPY ~SelphiraTweaks/2da/xpbonus.2da~ ~override~
