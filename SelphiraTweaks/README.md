@@ -19,7 +19,7 @@ Pourquoi les marchands prendraient le risque de se faire égorger ou piller en v
 Ce composant réduit les prix pour les personnages ayant une très faible réputation, simulant la crainte qu'auraient les marchants à leur égart.  
 Le prix reste cependant augmenté pour les petits délinquants.
 
-### Progression des sorts pour chaque classe (20 à 26)
+### Progression des sorts pour chaque classe (20 à 27)
 A haut niveau, la progression du nombre de sorts est totalement stoppée, certains mods ont réglés le problème, mais j'ai trouvé cela trop bourrin.  
 J'ai donc refait les tables de progression des sorts pour toutes les classes.  
 Le niveau auquel un personnage maîtrise un nouveau niveau de sort reste le même que dans le jeu original, mais le nombre de sort continue d'augmenter jusqu'au niveau 50.

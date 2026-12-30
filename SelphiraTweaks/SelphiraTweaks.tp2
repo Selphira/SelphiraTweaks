@@ -120,6 +120,19 @@ REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxsplprs.2da~ @401
 COPY ~SelphiraTweaks/2da/mxsplprs.2da~ ~override~
 
 ////////
+// Progression des sorts des chamans
+////////
+BEGIN @27
+GROUP @200
+DESIGNATED 27
+REQUIRE_PREDICATE GAME_IS ~bg2ee eet iwdee~ @400
+REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~mxsplshm.2da~ @401
+REQUIRE_PREDICATE FILE_EXISTS_IN_GAME ~splshmkn.2da~ @401
+
+COPY ~SelphiraTweaks/2da/mxsplshm.2da~ ~override~
+     ~SelphiraTweaks/2da/splshmkn.2da~ ~override~
+
+////////
 // Erudition des classes
 ////////
 BEGIN @30
